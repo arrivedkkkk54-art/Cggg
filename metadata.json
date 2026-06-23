@@ -1,0 +1,6 @@
+{
+  "name": "Ravi AI",
+  "description": "Ravi AI is a highly intelligent, warm, emotionally aware conversational assistant that feels natural, enjoyable, and human-like.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
